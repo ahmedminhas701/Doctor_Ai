@@ -1,0 +1,32 @@
+# Ignore the main folder completely (not needed for server)
+main/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore IDE/editor folders
+.idea/
+.vscode/
+
+# Ignore environment files
+environment.yml
+*.env
+
+# Ignore local models (server will download automatically)
+local_miniLM_model/
+vosk-model-small-en-us-0.15/
+
+# Ignore any OS generated files
+.DS_Store
+Thumbs.db
+
+# Keep only these important folders
+!server/
+!model/
+!data/
+!reports/

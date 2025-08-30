@@ -1,0 +1,137 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 2EBF-D19B
+D:.
+|   .gitignore.txt
+|   requirements.txt
+|   tree.txt
+|   
++---.ipynb_checkpoints
++---data
+|       1. software.pdf
+|       category-description.csv
+|       category-exercises.csv
+|       category-foods-main.csv
+|       category-foods.csv
+|       category-medicine.csv
+|       category_dist.png
+|       category_ex.png
+|       category_med.png
+|       disease-category.csv
+|       DiseaseAndSymptoms.csv
+|       disease_symptom_binary.csv
+|       food-nuitrition-2.csv
+|       food_nutrition.csv
+|       nutritional_profile.png
+|       refined_data.csv
+|       symptoms.csv
+|       
++---main
+|   |   cateogirzing_diseases.ipynb
+|   |   chatbot.ipynb
+|   |   doctor_ai_main.ipynb
+|   |   doctor_find.ipynb
+|   |   environment.yml
+|   |   Final_process-Copy1.ipynb
+|   |   Final_process.ipynb
+|   |   gemini_api.ipynb
+|   |   gemini_api.py
+|   |   language_translate.ipynb
+|   |   main.ipynb
+|   |   main2.ipynb
+|   |   process (4).ipynb
+|   |   process.ipynb
+|   |   symptom_matcher.ipynb
+|   |   Untitled.ipynb
+|   |   Untitled1.ipynb
+|   |   Untitled2.ipynb
+|   |   Untitled3.ipynb
+|   |   Untitled4.ipynb
+|   |   
+|   +---.ipynb_checkpoints
+|   |       cateogirzing_diseases-checkpoint.ipynb
+|   |       chatbot-checkpoint.ipynb
+|   |       doctor_ai_main-checkpoint.ipynb
+|   |       doctor_find-checkpoint.ipynb
+|   |       Final_process-checkpoint.ipynb
+|   |       Final_process-Copy1-checkpoint.ipynb
+|   |       gemini_api-checkpoint.ipynb
+|   |       language_translate-checkpoint.ipynb
+|   |       main-checkpoint.ipynb
+|   |       main2-checkpoint.ipynb
+|   |       process (4)-checkpoint.ipynb
+|   |       process-checkpoint.ipynb
+|   |       symptom_matcher-checkpoint.ipynb
+|   |       Untitled-checkpoint.ipynb
+|   |       Untitled1-checkpoint.ipynb
+|   |       Untitled2-checkpoint.ipynb
+|   |       Untitled3-checkpoint.ipynb
+|   |       Untitled4-checkpoint.ipynb
+|   |       
+|   +---local_miniLM_model
+|   |   |   config.json
+|   |   |   config_sentence_transformers.json
+|   |   |   model.safetensors
+|   |   |   modules.json
+|   |   |   README.md
+|   |   |   sentence_bert_config.json
+|   |   |   special_tokens_map.json
+|   |   |   tokenizer.json
+|   |   |   tokenizer_config.json
+|   |   |   vocab.txt
+|   |   |   
+|   |   +---1_Pooling
+|   |   |       config.json
+|   |   |       
+|   |   \---2_Normalize
+|   +---vosk-model-small-en-us-0.15
+|   |   |   README
+|   |   |   
+|   |   +---am
+|   |   |       final.mdl
+|   |   |       
+|   |   +---conf
+|   |   |       mfcc.conf
+|   |   |       model.conf
+|   |   |       
+|   |   +---graph
+|   |   |   |   disambig_tid.int
+|   |   |   |   Gr.fst
+|   |   |   |   HCLr.fst
+|   |   |   |   
+|   |   |   \---phones
+|   |   |           word_boundary.int
+|   |   |           
+|   |   \---ivector
+|   |           final.dubm
+|   |           final.ie
+|   |           final.mat
+|   |           global_cmvn.stats
+|   |           online_cmvn.conf
+|   |           splice.conf
+|   |           
+|   \---__pycache__
+|           gemini_api.cpython-311.pyc
+|           
++---model
+|       best_model_info.json
+|       class_dict.json
+|       saved_model1.pkl
+|       symptom_columns.json
+|       
++---reports
+\---server
+    |   LastProcess.py
+    |   server.py
+    |   
+    \---.idea
+        |   .gitignore
+        |   .name
+        |   misc.xml
+        |   modules.xml
+        |   server.iml
+        |   vcs.xml
+        |   workspace.xml
+        |   
+        \---inspectionProfiles
+                profiles_settings.xml
+                
